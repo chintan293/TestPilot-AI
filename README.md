@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # TestPilot AI
 
@@ -23,3 +24,6 @@ powered by browser automation and AI.
 ## Project Status
 
 Phase 1: Environment Setup
+=======
+# TestPilot-AI
+>>>>>>> a8f93a4294dd9dcc7186ae7d182899f847d76d95
