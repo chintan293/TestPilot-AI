@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Build files
+dist/
+build/
+
+# Playwright
+playwright-report/
+test-results/
+
+# Generated screenshots
+worker/example-screenshot.png
+screenshots/
+
+# Logs
+*.log
+
+# Editor
+.vscode/
