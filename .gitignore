@@ -15,6 +15,9 @@ build/
 playwright-report/
 test-results/
 
+# Playwright worker artifacts
+worker/artifacts/
+
 # Generated screenshots
 worker/example-screenshot.png
 screenshots/
